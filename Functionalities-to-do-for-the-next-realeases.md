@@ -1,7 +1,3 @@
-- The application must checks custom maps from Cache folder and it adds them to the launcher.
-
-- Allow to add multiples maps to the launcher through idWorkShop separated by comma.
-
 - Allow to add maps to the launcher through WorkShop's page.
 
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
