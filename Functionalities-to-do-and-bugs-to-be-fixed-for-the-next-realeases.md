@@ -16,7 +16,7 @@
 
 - Rewrite all entries of custom maps in KFEngine.ini and KFGame.ini
 
-- Mod support.
+- Mod support (Actually mods are working, add them like maps and use custom parameters, but need to be tested and use a good integration with the launcher).
 
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
 
