@@ -1,8 +1,8 @@
 **Bugs to be fixed**:
 
-- In WebAdmin page, there is no posibility to select custom maps in the combo of map selection.
+- In WebAdmin page, there is no posibility to select custom maps in the combo of map selection (FIXED. Ready for next release).
 
-- When the launcher updates the server, it detects new maps from MapCycle and then it adds them to official maps. This causes sometimes an error, possible custom maps can be added like official maps.
+- When the launcher updates the server, it detects new maps from MapCycle and then it adds them to official maps. This causes sometimes an error, possible custom maps can be added like official maps (FIXED. Ready for next release).
 
 **Functionalities to do**:
 
@@ -10,11 +10,11 @@
 
 - Allow to select/deselect all custom maps just pressing a button (DONE. Ready for next release)
 
+- Rewrite all entries of custom maps in KFEngine.ini and KFGame.ini (DONE. Ready for next release)
+
 - You should be able to select and delete official maps (this action will remove the official map from the launcher, NOT from the server).
 
 - The launcher should be able to recover deleted official maps when you import maps from server.
-
-- Rewrite all entries of custom maps in KFEngine.ini and KFGame.ini
 
 - Mod support (Actually mods are working, add them like maps and use custom parameters, but need to be tested and use a good integration with the launcher).
 
