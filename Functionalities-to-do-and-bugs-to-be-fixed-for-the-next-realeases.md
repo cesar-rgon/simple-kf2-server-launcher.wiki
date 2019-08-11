@@ -12,9 +12,9 @@
 
 - Rewrite all entries of custom maps in KFEngine.ini and KFGame.ini (DONE. Ready for next release)
 
-- You should be able to select and delete official maps (this action will remove the official map from the launcher, NOT from the server).
+- You should be able to select and delete official maps (this action will remove the official map from the launcher, NOT from the server) (DONE. Ready for next release)
 
-- The launcher should be able to recover deleted official maps when you import maps from server.
+- The launcher should be able to recover deleted official maps when you import maps from server (DONE. Ready for next release)
 
 - Mod support (Actually mods are working, add them like maps and use custom parameters, but need to be tested and use a good integration with the launcher).
 
