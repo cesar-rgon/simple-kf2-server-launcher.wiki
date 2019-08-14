@@ -1,6 +1,8 @@
 **Bugs to be fixed**:
+- You can not delete a map that is being selected in the combo of maps in main page. Solution: The launcher must unselect the map before remove it.
 
 **Functionalities to do**:
+- Custom parameters: Allow parameters starting with ? as well as without ?
 
 - Mod support (Actually mods are working, add them like maps and use custom parameters, but need to be tested and use a good integration with the launcher).
 
