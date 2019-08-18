@@ -1,5 +1,5 @@
 **Bugs to be fixed**:
-- When you rename Default folder sometimes generates an error (folder exists) (FIXED. Ready for next release)
+- When you rename Default profile sometimes generates an error (folder exists) (FIXED. Ready for next release)
 - When the profile has been renamed and back to main page, the new profile name has not been selected (FIXED. Ready for next release)
 
 **Functionalities to do**:
