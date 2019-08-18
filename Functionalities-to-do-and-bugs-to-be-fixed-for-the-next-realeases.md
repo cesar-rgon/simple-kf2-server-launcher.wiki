@@ -16,3 +16,11 @@
 - Translate all to Spanish. Create a new documentation file LEEME.md.
 
 - Add tooltips to interface's components.
+
+- Export profiles from launcher to a file. Import profiles from a file to the launcher.
+
+- Clone profiles. All configuration should be kept, except profile name.
+
+- Custom maps and mods per profile. Not retro-compatible change.
+
+- Launch multiple profiles at a same time.
