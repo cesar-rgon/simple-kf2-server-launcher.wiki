@@ -5,6 +5,8 @@
 **Functionalities to do**:
 - Review visibility of maps in the launcher. The previews should be centered. (DONE. Ready for next release).
 
+- Save maximized state, save maps slider value and restore them when application is launched again. (DONE. Ready for next release).
+
 - Custom parameters: Allow parameters starting with ? as well as without ?
 
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
