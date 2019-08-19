@@ -11,6 +11,8 @@
 
 - Custom parameters: Allow parameters starting with ? as well as without ? (DONE. Ready for next release).
 
+- Launch multiple profiles at a same time. (DONE. Ready for next release).
+
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
 
 - The launcher must allow parameters by console to be able to load a profile and run the server directly without interaction with launcher's interface.
@@ -24,5 +26,3 @@
 - Export profiles from launcher to a file. Import profiles from a file to the launcher.
 
 - Custom maps and mods per profile. Not retro-compatible change.
-
-- Launch multiple profiles at a same time.
