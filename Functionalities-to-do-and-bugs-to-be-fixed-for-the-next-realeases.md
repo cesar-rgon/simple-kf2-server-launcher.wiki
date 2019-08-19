@@ -7,6 +7,8 @@
 
 - Save maximized state, save maps slider value and restore them when application is launched again. (DONE. Ready for next release).
 
+- Clone profiles. All configuration should be kept, except profile name. (DONE. Ready for next release).
+
 - Custom parameters: Allow parameters starting with ? as well as without ?
 
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
@@ -20,8 +22,6 @@
 - Add tooltips to interface's components.
 
 - Export profiles from launcher to a file. Import profiles from a file to the launcher.
-
-- Clone profiles. All configuration should be kept, except profile name.
 
 - Custom maps and mods per profile. Not retro-compatible change.
 
