@@ -9,7 +9,7 @@
 
 - Clone profiles. All configuration should be kept, except profile name. (DONE. Ready for next release).
 
-- Custom parameters: Allow parameters starting with ? as well as without ?
+- Custom parameters: Allow parameters starting with ? as well as without ? (DONE. Ready for next release).
 
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
 
