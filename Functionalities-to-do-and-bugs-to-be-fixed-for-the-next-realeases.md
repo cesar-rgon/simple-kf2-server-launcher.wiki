@@ -13,6 +13,8 @@
 
 - Launch multiple profiles at a same time. (DONE. Ready for next release).
 
+- Join to a specific server. Select one profile to join. (DONE. Ready for next release).
+
 - Join a server through public ip address instead of local ip address.
 
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
