@@ -17,6 +17,8 @@
 
 - Join a server through public ip address instead of local ip address. (DONE. Ready for next release).
 
+- Export profiles from launcher to a file. Import profiles from a file to the launcher. (DONE. Ready for next release).
+
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
 
 - The launcher must allow parameters by console to be able to load a profile and run the server directly without interaction with launcher's interface.
@@ -26,7 +28,5 @@
 - Translate all to Spanish. Create a new documentation file LEEME.md.
 
 - Add tooltips to interface's components.
-
-- Export profiles from launcher to a file. Import profiles from a file to the launcher.
 
 - Custom maps and mods per profile. Not retro-compatible change.
