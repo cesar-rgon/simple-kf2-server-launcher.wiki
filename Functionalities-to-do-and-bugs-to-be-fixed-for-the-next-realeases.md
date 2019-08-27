@@ -2,7 +2,7 @@
 
 **Functionalities to do**:
 
-- Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. ¿Need new table in database? Change not retro-compatible.
+- Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. (DONE. Ready for next release).
 
 - The launcher must allow parameters by console to be able to load a profile and run the server directly without interaction with launcher's interface.
 
