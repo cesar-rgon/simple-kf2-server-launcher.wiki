@@ -1,12 +1,15 @@
 **Bugs to be fixed**:
+- When you add a new profile and this profile is unique, it is not automatically selected in main page (FIXED. Ready for next release).
+
+- When you delete a profile and this one was the actual selected profile in main page, the selected profile is not changed automatically (FIXED. Ready for next release).
 
 **Functionalities to do**:
 
 - Add relationship between combos. For example: Endless mode --> Disable combo of number of waves, etc. (DONE. Ready for next release).
 
-- Multi-lingual support. (WORK IN PROGRESS)
+- Multi-lingual support. (DONE. Ready for next release).
 
-- Translate all to Spanish.
+- Translate all to Spanish. (DONE. Ready for next release).
 
 - Add tooltips to interface's components.
 
