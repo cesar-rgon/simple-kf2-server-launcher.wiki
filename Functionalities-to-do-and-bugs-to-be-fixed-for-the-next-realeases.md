@@ -11,7 +11,7 @@
 
 - Translate all to Spanish. (DONE. Ready for next release).
 
-- Add tooltips to interface's components.
+- Add tooltips to interface's components (WORK IN PROGRESS)
 
 - Create a new documentation file LEEME.md.
 
