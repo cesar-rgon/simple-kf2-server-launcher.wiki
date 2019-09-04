@@ -11,11 +11,11 @@
 
 - Translate all to Spanish. (DONE. Ready for next release).
 
-- Add tooltips to interface's components (WORK IN PROGRESS)
-
-- Create a new documentation file LEEME.md.
+- Add tooltips to interface's components (DONE. Ready for next release).
 
 - The launcher must allow parameters by console to be able to load a profile and run the server directly without interaction with launcher's interface.
+
+- Create a new documentation file LEEME.md.
 
 - Add a tutorial video in Youtube and put a link in documentation.
 
