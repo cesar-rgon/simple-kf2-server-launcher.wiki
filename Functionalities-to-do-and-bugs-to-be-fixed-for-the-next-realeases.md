@@ -15,7 +15,7 @@
 
 - The launcher must allow parameters by console to be able to load a profile and run the server directly without interaction with launcher's interface. (DONE. Ready for next release).
 
-- Create a new documentation file LEEME.md.
+- Create a new documentation file LEEME.md. (WORK IN PROGRESS)
 
 - Custom maps and mods per profile. Not retro-compatible change.
 
