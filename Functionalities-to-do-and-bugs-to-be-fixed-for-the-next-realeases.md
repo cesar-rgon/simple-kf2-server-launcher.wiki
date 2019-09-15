@@ -2,6 +2,6 @@
 
 **Functionalities to do**:
 
-- Custom maps and mods per profile. Not retro-compatible change. (WORK IN PROGRESS)
+- Custom maps and mods per profile. Not retro-compatible change. (DONE. Ready for next release)
 
-- Add a tutorial video in Youtube and put a link in documentation.
+- Import/Export profiles: must import/export not only profiles but also maps, game types, difficulties, lengths and msx.players (WORK IN PROGRESS)
