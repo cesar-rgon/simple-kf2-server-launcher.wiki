@@ -2,4 +2,4 @@
 
 **Functionalities to do**:
 
-- Translation to French (by -foG.Nox) (WORK IN PROGRESS)
+- Translation to French (by -foG.Nox) (DONE. Ready for next release)
