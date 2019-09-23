@@ -6,3 +6,4 @@
 **Functionalities to do**:
 
 - Translation to French (by -foG.Nox) (DONE. Ready for next release)
+- Max.Players up to 12 (DONE. Ready for next release)
