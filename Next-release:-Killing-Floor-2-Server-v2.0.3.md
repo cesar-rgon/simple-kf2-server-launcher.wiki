@@ -3,9 +3,9 @@
 
 
 **New features**:
-- Posibility to enable or disable takeover of your server from the launcher.
+- Posibility to enable or disable takeover of your server from the launcher. (WORK IN PROGRESS)
 
 
 **Changes**:
 - Put the console field in a new menu screen: "Console"
-- Combo of maps with name and preview of them
+- Combo of maps with name and preview of them (WORK IN PROGRESS)
