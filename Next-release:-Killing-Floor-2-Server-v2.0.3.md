@@ -7,5 +7,5 @@
 
 
 **Changes**:
-- Put the console field in a new menu screen: "Console"
+- Put the console field in a new menu screen: "Console" (DONE)
 - Combo of maps with name and preview of them (DONE)
