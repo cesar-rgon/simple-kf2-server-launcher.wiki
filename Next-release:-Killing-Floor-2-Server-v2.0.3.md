@@ -8,4 +8,4 @@
 
 **Changes**:
 - Put the console field in a new menu screen: "Console"
-- Combo of maps with name and preview of them (WORK IN PROGRESS)
+- Combo of maps with name and preview of them (DONE)
