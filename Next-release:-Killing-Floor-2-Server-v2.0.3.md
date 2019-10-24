@@ -3,7 +3,7 @@
 
 
 **New features**:
-- Posibility to enable or disable takeover of your server from the launcher. (WORK IN PROGRESS)
+- Posibility to enable or disable takeover of your server from the launcher. (DONE)
 
 
 **Changes**:
