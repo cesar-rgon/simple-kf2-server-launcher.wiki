@@ -10,3 +10,4 @@
 - Put the console field in a new menu screen: "Console" (DONE)
 - Combo of maps with name and preview of them (DONE)
 - New custom icon for the launcher (DONE)
+- Update screenshots and documentation
