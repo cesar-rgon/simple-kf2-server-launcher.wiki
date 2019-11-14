@@ -2,16 +2,15 @@
 - Logs are registering errors trying to set as downloaded the official maps. The official maps should not be taken into account but only custom maps and mods.
 
 **New features**:
-- In "import maps" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
-
-- In "import profiles" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
-
 - Advanced features that should be available in Main Page of the launcher: team collision, admin pausing, chat logging, multiadmin settings.
 
 - Visual indicator to show when proccess slow operations.
 
+**Changes**:
+- In "import maps" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
+
+- In "import profiles" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
+
 - Show a new button in some dialog windows to allow the selection of all options available.
 
-
-**Changes**:
 - The new map "Sanitarium" must be available in official map list in the launcher.
