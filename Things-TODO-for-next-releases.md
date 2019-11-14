@@ -4,7 +4,7 @@
 **New features**:
 - Advanced features that should be available in Main Page of the launcher: team collision, admin pausing, chat logging, multiadmin settings.
 
-- Visual indicator to show when proccess slow operations.
+- Visual indicator to be shown when proccess slow operations.
 
 **Changes**:
 - In "import maps" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
