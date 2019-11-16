@@ -7,6 +7,8 @@
 - Visual indicator to be shown when proccess slow operations.
 
 **Changes**:
+- Redesign of Main Page to include tabs for "Basic configuration" and "Advanced configuration". (WORK IN PROGRESS)
+
 - In "import maps" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
 
 - In "import profiles" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
