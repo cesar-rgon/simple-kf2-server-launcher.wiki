@@ -1,5 +1,5 @@
 **Bugs to be fixed**:
-- Logs are registering errors trying to set as downloaded the official maps. The official maps should not be taken into account but only custom maps and mods.
+- Logs are registering errors trying to set as downloaded the official maps. The official maps should not be taken into account but only custom maps and mods. (WORK IN PROGRESS)
 
 **New features**:
 - Advanced features that should be available in Main Page of the launcher: team collision, admin pausing, chat logging, multiadmin settings.
@@ -7,7 +7,7 @@
 - Visual indicator to be shown when proccess slow operations.
 
 **Changes**:
-- Redesign of Main Page to include tabs for "Basic configuration" and "Advanced configuration". (WORK IN PROGRESS)
+- Redesign of Main Page to include tabs for "Basic Parameters" and "Advanced Parameters". (DONE. Ready for next release)
 
 - In "import maps" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
 
