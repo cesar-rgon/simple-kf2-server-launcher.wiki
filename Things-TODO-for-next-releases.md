@@ -6,6 +6,8 @@
 
 - Visual indicator to be shown when proccess slow operations.
 
+- Posibility that the launcher executes a runable file automatically before at least one KF2 server starts.
+
 **Changes**:
 - Redesign of Main Page to include tabs for "Basic Parameters" and "Advanced Parameters". (DONE. Ready for next release)
 
