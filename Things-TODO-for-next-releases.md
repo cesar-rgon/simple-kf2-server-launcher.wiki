@@ -2,7 +2,9 @@
 - Logs are registering errors trying to set as downloaded the official maps. The official maps should not be taken into account but only custom maps and mods. (FIXED. Ready for next release)
 
 **New features**:
-- Advanced features that should be available in Main Page of the launcher: team collision, admin pausing, chat logging, multiadmin settings (WORK IN PROGRESS)
+- Advanced features that should be available in Main Page of the launcher: team collision, admin pausing, chat logging, etc (DONE. Ready for next release)
+
+- Add MultiAdmin settings to the launcher.
 
 - Visual indicator to be shown when proccess slow operations.
 
