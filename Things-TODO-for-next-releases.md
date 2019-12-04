@@ -13,9 +13,9 @@
 **Changes**:
 - Redesign of Main Page to include tabs for "Basic Parameters" and "Advanced Parameters". (DONE. Ready for next release)
 
-- In "import maps" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher. (WORK IN PROGRESS)
+- In "import maps" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher. (DONE. Ready for next release)
 
-- In "import profiles" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher.
+- In "import profiles" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher. (WORK IN PROGRESS)
 
 - Show a new button in some dialog windows to allow the selection of all options available.
 
