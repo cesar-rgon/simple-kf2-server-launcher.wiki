@@ -15,8 +15,8 @@
 
 - In "import maps" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher. (DONE. Ready for next release)
 
-- In "import profiles" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher. (WORK IN PROGRESS)
+- In "import profiles" operation, show a new dialog window to choose which custom maps or mods must be imported from server to the launcher. (DONE. Ready for next release)
 
-- Show a new button in some dialog windows to allow the selection of all options available.
+- Show a new button in some dialog windows to allow the selection/un-selection of all options available. (WORK IN PROGRESS)
 
 - The new map "Sanitarium" must be available in official map list in the launcher.
