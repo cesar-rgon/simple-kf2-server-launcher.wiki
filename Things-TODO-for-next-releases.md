@@ -19,4 +19,6 @@
 
 - Show a new button in some dialog windows to allow the selection/un-selection of all options available. (DONE. Ready for next release)
 
-- The new map "Sanitarium" must be available in official map list in the launcher.
+- The new map "Sanitarium" must be available in official map list in the launcher. (DONE. Ready for next release)
+
+- Update screenshots and documentation.
