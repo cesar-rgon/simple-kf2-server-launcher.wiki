@@ -21,4 +21,4 @@
 
 - The new map "Sanitarium" must be available in official map list in the launcher. (DONE. Ready for next release)
 
-- Update screenshots and documentation. (WORK IN PROGRESS)
+- Update screenshots and documentation. (DONE. Ready for next release)
